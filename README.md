@@ -15,11 +15,10 @@
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=flat&logo=reddit&logoColor=white)](https://www.reddit.com/user/Clean_Arachnid6006/)
 
 ---
+</div>
 
-Hello! I'm HakikyTara, a 12 y.o Teenager that interest on basically everything.</div>
+Hello! I'm HakikyTara, a 12 y.o Teenager that basically interest on everything.
 
-Welcome to my Homepage, i'm HakikyTara, i am a children from indonesia that wants to be a developer.
+Currently, I make some text editor linux called "Chill". Inspired from old unix/linux text editor called *ed*. This text editor is just a hobby project of mine that I work on in my spare time.
 
-Currently, i'm developing and making a text editor called Chill Editor, inspired from old unix/linux editor called ed.
-
-Thanks for visiting my profile, support my project!.
+Thanks for visiting my profile, support my project and follow for more cool thingy's.
