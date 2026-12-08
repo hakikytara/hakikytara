@@ -24,6 +24,6 @@
 
 Currently, i'm making a text editor called Chill Editor (basically Chill), built in python. The progress of the project was significant although no one (actually) knows what i'm doing so i'm working on it to be popular (it's very minimalist text editor, you should try it too!).
 
-I'm interested on programming languages, science, history, biology, basically everything. You can talk to me via Email or be my project contributor!.
+I'm interested on programming languages, science, history, biology, basically everything. You can talk to me via Email or be my project contributor!. I'm working in GitHub when in my leisure time (when go home after school, and many).
 
 Thanks for visiting my profile, support my project and follow for more cool thingy's.
