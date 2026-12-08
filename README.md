@@ -16,9 +16,14 @@
 
 ---
 </div>
+<div align="center">
+  Hello! I'm HakikyTara, a 12 y.o Teenager that basically interest on everything.
+</div>
 
-Hello! I'm HakikyTara, a 12 y.o Teenager that basically interest on everything.
+<br>
 
-Currently, I make some text editor linux called "Chill". Inspired from old unix/linux text editor called *ed*. This text editor is just a hobby project of mine that I work on in my spare time.
+Currently, i'm making a text editor called Chill Editor (basically Chill), built in python. The progress of the project was significant although no one (actually) knows what i'm doing so i'm working on it to be popular (it's very minimalist text editor, you should try it too!).
+
+I'm interested on programming languages, science, history, biology, basically everything. You can talk to me via Email or be my project contributor!.
 
 Thanks for visiting my profile, support my project and follow for more cool thingy's.
